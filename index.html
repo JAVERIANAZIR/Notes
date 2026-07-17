@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Personal workspace</p>
+          <h1>Notes App</h1>
+        </div>
+        <button id="clear-all" class="ghost-button" type="button">Clear all</button>
+      </header>
+
+      <main class="layout">
+        <section class="panel composer">
+          <h2>Create a note</h2>
+          <form id="note-form">
+            <label for="title">Title</label>
+            <input id="title" name="title" type="text" maxlength="60" placeholder="Your note title" required />
+
+            <label for="content">Content</label>
+            <textarea id="content" name="content" rows="8" placeholder="Write your thoughts here..." required></textarea>
+
+            <div class="form-actions">
+              <span id="char-count">0 characters</span>
+              <button class="primary-button" type="submit">Save note</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel notes-panel">
+          <div class="panel-heading">
+            <h2>Your notes</h2>
+            <span id="note-count">0 saved</span>
+          </div>
+          <div id="notes-list" class="notes-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
